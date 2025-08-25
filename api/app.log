@@ -1,0 +1,84 @@
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: None, User Query: What is GreeField?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+WARNING:chromadb.segment.impl.vector.local_persistent_hnsw:Number of requested results 2 is greater than number of elements in index 1, updating n_results = 1
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e608fafc-9641-4f73-a0e3-5c82de08a465, AI Response: GreenFields BioTech is a company based in Zurich, Switzerland, specializing in sustainable agriculture and biotechnology. It is known for its innovative research aimed at developing eco-friendly farming solutions. The company's headquarters in Zurich allows it to collaborate effectively with top academic institutions and industry professionals to advance its mission.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: e608fafc-9641-4f73-a0e3-5c82de08a465, User Query: What is GreenField was founded?
+
+, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e608fafc-9641-4f73-a0e3-5c82de08a465, AI Response: The context provided does not specify the founding date of GreenFields BioTech. However, it does mention the founding of GreenGrow Innovations in 2010, a different company focused on sustainable farming. If you need information about when GreenFields BioTech was founded, additional sources or specific company data would be required.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: None, User Query: Hello, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e322f5ee-df28-4f9e-a85c-441e06527aa8, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: e322f5ee-df28-4f9e-a85c-441e06527aa8, User Query: What is GreenGrow?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e322f5ee-df28-4f9e-a85c-441e06527aa8, AI Response: GreenGrow Innovations is a company founded in 2010 by Sarah Chen and Michael Rodriguez, both agricultural engineers passionate about sustainable farming. The company started in Portland, Oregon, with the mission to make farming more environmentally friendly and efficient. GreenGrow initially focused on developing smart irrigation systems to reduce water usage. Over time, they expanded their product line to include the SoilHealth Monitor and the EcoHarvest System, which integrate smart irrigation, soil monitoring, and automated harvesting. 
+
+Today, GreenGrow employs over 200 people and operates offices in California and Iowa. The company continues to develop sustainable agricultural technologies, including vertical farming, drought-resistant crops, and AI-powered farm management systems. They also collaborate with universities and research institutions and host annual conferences to promote sustainable farming practices.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: None, User Query: hello, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0ee46afc-9f08-4fc4-9435-58dd3d877ef8, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 0ee46afc-9f08-4fc4-9435-58dd3d877ef8, User Query: What is QuantumNext System?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0ee46afc-9f08-4fc4-9435-58dd3d877ef8, AI Response: QuantumNext Systems is a company headquartered in Bangalore, Karnataka, India. It specializes in quantum computing and advanced data processing. Being situated in Bangalore, often called the "Silicon Valley of India," the company benefits from access to a rich pool of engineering talent and a growing tech ecosystem. This positioning enables QuantumNext Systems to push the boundaries of computational innovation. If you have more specific questions about their work or products, feel free to ask!
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: None, User Query: Hi, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 214b4af9-fb9b-4b7e-98ee-c27f289bc1e7, AI Response: Hello! How can I assist you today?
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: None, User Query: When was Green Fields founded?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ff683fbf-fb8c-4653-937a-f4e436d534d6, AI Response: I'm sorry, but the information regarding the founding date of GreenFields BioTech is not provided in the context given.
+INFO:root:Session ID: ff683fbf-fb8c-4653-937a-f4e436d534d6, User Query: Who is CEO?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ff683fbf-fb8c-4653-937a-f4e436d534d6, AI Response: I'm sorry, but the context provided does not include information about the CEO of GreenFields BioTech.
+INFO:root:Session ID: ff683fbf-fb8c-4653-937a-f4e436d534d6, User Query: What is GreenFields BioTech.
+
+, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ff683fbf-fb8c-4653-937a-f4e436d534d6, AI Response: GreenFields BioTech is a company headquartered in Zurich, Switzerland, known for its groundbreaking research in sustainable agriculture and biotechnology. The company focuses on creating eco-friendly farming solutions and benefits from being strategically located in Zurich, which is recognized for its leadership in scientific research and innovation. This location allows GreenFields BioTech to collaborate with leading academic institutions and industry experts.
+INFO:root:Session ID: None, User Query: Hello, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2944d32b-b54b-4c94-b76e-6b98c8b5d358, AI Response: Hello! How can I assist you today?
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: None, User Query: What is techwave?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2905aa55-59ea-4985-999f-3e85780fbdee, AI Response: TechWave Innovations is a company specializing in cutting-edge AI and machine learning solutions. It is headquartered in San Francisco, California, USA, within the dynamic tech environment of Silicon Valley. This location provides TechWave Innovations with access to top talent and a network of innovative enterprises.
+INFO:root:Session ID: 2905aa55-59ea-4985-999f-3e85780fbdee, User Query: who is CEO?, Model: gpt-4o
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2905aa55-59ea-4985-999f-3e85780fbdee, AI Response: I'm sorry, but the information regarding the CEO of TechWave Innovations is not provided in the given context.
+INFO:root:Session ID: 2905aa55-59ea-4985-999f-3e85780fbdee, User Query: What is Greengrow, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2905aa55-59ea-4985-999f-3e85780fbdee, AI Response: GreenGrow Innovations is a company focused on sustainable farming practices. Founded in 2010 by agricultural engineers Sarah Chen and Michael Rodriguez, it started in a small garage in Portland, Oregon. The company's mission is to make farming more environmentally friendly and efficient. 
+
+Initially, GreenGrow developed smart irrigation systems, launching their first product, the WaterWise Sensor, in 2012. This product gained popularity among local farmers, allowing the company to expand its research and development efforts. By 2015, GreenGrow had moved into a larger office and research facility, coinciding with the launch of their second major product, the SoilHealth Monitor, which analyzes soil composition and provides real-time recommendations for optimal crop growth.
